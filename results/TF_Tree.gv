@@ -1,0 +1,10 @@
+digraph G {
+"base_link" -> "base_rotation_link"[label=" Broadcaster: default_authority\nAverage rate: 10.196\nBuffer length: 5.1\nMost recent transform: 1797357392.111299\nOldest transform: 1797357387.011172\n"];
+"base_rotation_link" -> "upper_arm_link"[label=" Broadcaster: default_authority\nAverage rate: 10.196\nBuffer length: 5.1\nMost recent transform: 1797357392.111299\nOldest transform: 1797357387.011172\n"];
+"upper_arm_link" -> "forearm_link"[label=" Broadcaster: default_authority\nAverage rate: 10.196\nBuffer length: 5.1\nMost recent transform: 1797357392.111299\nOldest transform: 1797357387.011172\n"];
+"forearm_link" -> "end_effector_link"[label=" Broadcaster: default_authority\nAverage rate: 10.196\nBuffer length: 5.1\nMost recent transform: 1797357392.111299\nOldest transform: 1797357387.011172\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1797357392.120632"[ shape=plaintext ] ;
+}->"base_link";
+}
